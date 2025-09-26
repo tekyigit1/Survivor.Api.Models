@@ -1,0 +1,6 @@
+@Survivor.Api.Models_HostAddress = http://localhost:5085
+
+GET {{Survivor.Api.Models_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
